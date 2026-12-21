@@ -1,8 +1,8 @@
 # MENARA PASANG — pinjam menit dari ruang lain, pasang menghapus petunjukmu: 2.304 percobaan kunci, 216 hotspot, 144 puzzle, 132 rute, 36 jebakan
 
-[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/skykc/best-escape-room-game-20261221-1600/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/skykc/best-escape-room-game-20261221-1600/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600/skykc/best-escape-room-game-20261221-1600/link.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/skykc/best-escape-room-game-20261221-1600/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/skykc/best-escape-room-game-20261221-1600/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 Escape room menara mercusuar di muara sungai Nusantara yang perlahan
 tenggelam oleh pasang. Verb intinya bukan sekadar klik hotspot mencari
@@ -51,3 +51,5 @@ sebelum pasang menghapusnya.
 Jalankan penyerahan lokal: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
 
 Lisensi MIT.
+
+Entered on [make.fun](https://make.fun/bounty/best-escape-room-game-20261221-1600?ref=6en97dxm)
